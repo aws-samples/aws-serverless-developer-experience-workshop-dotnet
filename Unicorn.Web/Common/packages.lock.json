@@ -22,20 +22,20 @@
       },
       "AWSSDK.DynamoDBv2": {
         "type": "Direct",
-        "requested": "[4.1.0.3, )",
-        "resolved": "4.1.0.3",
-        "contentHash": "E/HlGsFqZnGVbQ4mNDqc9tBehKZXJXFM76uYLkPpvbA0NTn41BSTJ10zrfYE4VjB4ujTmFqrGIjEvYLmZLf44Q==",
+        "requested": "[4.1.0.4, )",
+        "resolved": "4.1.0.4",
+        "contentHash": "XpeCv0xbb+7e7iiF5dNDQ0IAj1INmAW39I/mIe+jRdsPV2v+HKreY6j0x2m9OJYBgaiSIH2A3leD1/CrgohYzg==",
         "dependencies": {
-          "AWSSDK.Core": "[4.1.1.2, 5.0.0)"
+          "AWSSDK.Core": "[4.1.1.3, 5.0.0)"
         }
       },
       "AWSSDK.XRay": {
         "type": "Direct",
-        "requested": "[4.1.0.2, )",
-        "resolved": "4.1.0.2",
-        "contentHash": "4QgOehq1VB50BiVISpCLI1TsvnwBFPjHalfVuVMXziCGLb8+gQwbaSWAElJrPL1lDVlSVt5XlWpCtqjYdHo1vw==",
+        "requested": "[4.1.0.3, )",
+        "resolved": "4.1.0.3",
+        "contentHash": "d3zCKFxkfsJpQNCRN7ZFg0ik7+v0RJ5C+WszDuI6KGbQSwX2r7oLBpDW+3uzU32z0vbej6C7yBHx79+keO8sBw==",
         "dependencies": {
-          "AWSSDK.Core": "[4.1.1.1, 5.0.0)"
+          "AWSSDK.Core": "[4.1.1.3, 5.0.0)"
         }
       },
       "AWSXRayRecorder.Handlers.AwsSdk": {
@@ -64,8 +64,8 @@
       },
       "AWSSDK.Core": {
         "type": "Transitive",
-        "resolved": "4.1.1.2",
-        "contentHash": "RETCWprYHiCwwL6mgLnhCF/w7gwpHaGVIKU+Th+xDs0yzs2b7rgz09nicLT5+k0qm7OJxze6fqiU4ZdmC3tu5A==",
+        "resolved": "4.1.1.3",
+        "contentHash": "3RoXkLV9Fa9We4ZgafbWoBGhYGEeB9XJUWN7Nr0jTgQoJMhI6aIdv1QPZJ849/kl+udW/yiuRjSiA5VrU+S7bw==",
         "dependencies": {
           "AWSSDK.Extensions.Numerics": "[4.1.0, 5.0.0)",
           "System.IO.Hashing": "11.0.0"

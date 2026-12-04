@@ -25,9 +25,9 @@
       },
       "AWS.Lambda.Powertools.Logging": {
         "type": "Direct",
-        "requested": "[3.2.2, )",
-        "resolved": "3.2.2",
-        "contentHash": "VZ2o/8cVtuo+1LaTORo62LEOx87SeRE+VAu2VRsg2AWdT3Wx4c+WSRnhWB1yP6jnvMzvy2FKjWQ5BU+dSoWY3A==",
+        "requested": "[3.3.0, )",
+        "resolved": "3.3.0",
+        "contentHash": "VqOaZkDnVW/WOg+ETlm5EYBmXC/lvAjYLa/zTz4sw2ZvJxhytRQOtDHo6GSnDqfKUMb7jxpv9jmBkSJwB39XvA==",
         "dependencies": {
           "Amazon.Lambda.Core": "2.8.0",
           "Amazon.Lambda.Serialization.SystemTextJson": "2.4.4",
@@ -38,9 +38,9 @@
       },
       "AWS.Lambda.Powertools.Metrics": {
         "type": "Direct",
-        "requested": "[3.2.2, )",
-        "resolved": "3.2.2",
-        "contentHash": "6YJKF3fs4OCzsE/eaJNXwgcj7GMHuAczCcXd11HIjYRoXTKd/0ubcOQ3mFOQDqkqzwW/fMWBucm1JUvzyBRzTA==",
+        "requested": "[3.3.0, )",
+        "resolved": "3.3.0",
+        "contentHash": "woa0Fpt/6Pc/+tVjWaPJtjrlvEELuqRos4jha7cKk2rUIaTNW/QEKST9QHydce+eZOlFRKl26NHQmup7An41iw==",
         "dependencies": {
           "Amazon.Lambda.Core": "2.8.0",
           "AspectInjector": "2.8.1"
@@ -48,9 +48,9 @@
       },
       "AWS.Lambda.Powertools.Tracing": {
         "type": "Direct",
-        "requested": "[3.2.2, )",
-        "resolved": "3.2.2",
-        "contentHash": "RiATfbisiVTzxnXCTFuaOPFqzVP/Bf5jTVJ1PmjFCECPvO6FoLTMFoJGa7+Dsz5xpIzgFg+Ez3bo9IwLqrZwyQ==",
+        "requested": "[3.3.0, )",
+        "resolved": "3.3.0",
+        "contentHash": "ZtcKIE0Jnbd6iUGXnFFvzq4FaxZOrZp14fcJhwgQM4n6ITWHzX1j+Df0KxQlKAbPpwM+jXzN+Lcaluybg59yDA==",
         "dependencies": {
           "AWSSDK.XRay": "4.0.3.7",
           "AWSXRayRecorder.Core": "2.15.0",
@@ -62,20 +62,20 @@
       },
       "AWSSDK.DynamoDBv2": {
         "type": "Direct",
-        "requested": "[4.1.0.3, )",
-        "resolved": "4.1.0.3",
-        "contentHash": "E/HlGsFqZnGVbQ4mNDqc9tBehKZXJXFM76uYLkPpvbA0NTn41BSTJ10zrfYE4VjB4ujTmFqrGIjEvYLmZLf44Q==",
+        "requested": "[4.1.0.4, )",
+        "resolved": "4.1.0.4",
+        "contentHash": "XpeCv0xbb+7e7iiF5dNDQ0IAj1INmAW39I/mIe+jRdsPV2v+HKreY6j0x2m9OJYBgaiSIH2A3leD1/CrgohYzg==",
         "dependencies": {
-          "AWSSDK.Core": "[4.1.1.2, 5.0.0)"
+          "AWSSDK.Core": "[4.1.1.3, 5.0.0)"
         }
       },
       "AWSSDK.XRay": {
         "type": "Direct",
-        "requested": "[4.1.0.2, )",
-        "resolved": "4.1.0.2",
-        "contentHash": "4QgOehq1VB50BiVISpCLI1TsvnwBFPjHalfVuVMXziCGLb8+gQwbaSWAElJrPL1lDVlSVt5XlWpCtqjYdHo1vw==",
+        "requested": "[4.1.0.3, )",
+        "resolved": "4.1.0.3",
+        "contentHash": "d3zCKFxkfsJpQNCRN7ZFg0ik7+v0RJ5C+WszDuI6KGbQSwX2r7oLBpDW+3uzU32z0vbej6C7yBHx79+keO8sBw==",
         "dependencies": {
-          "AWSSDK.Core": "[4.1.1.1, 5.0.0)"
+          "AWSSDK.Core": "[4.1.1.3, 5.0.0)"
         }
       },
       "AWSXRayRecorder.Handlers.AwsSdk": {
@@ -99,8 +99,8 @@
       },
       "AWSSDK.Core": {
         "type": "Transitive",
-        "resolved": "4.1.1.2",
-        "contentHash": "RETCWprYHiCwwL6mgLnhCF/w7gwpHaGVIKU+Th+xDs0yzs2b7rgz09nicLT5+k0qm7OJxze6fqiU4ZdmC3tu5A==",
+        "resolved": "4.1.1.3",
+        "contentHash": "3RoXkLV9Fa9We4ZgafbWoBGhYGEeB9XJUWN7Nr0jTgQoJMhI6aIdv1QPZJ849/kl+udW/yiuRjSiA5VrU+S7bw==",
         "dependencies": {
           "AWSSDK.Extensions.Numerics": "[4.1.0, 5.0.0)",
           "System.IO.Hashing": "11.0.0"
